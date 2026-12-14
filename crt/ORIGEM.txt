@@ -1,0 +1,11 @@
+As quatro imagens PNG são as fornecidas pelo Luís, byte a byte; não foram
+substituídas por imagens novas. O recorte e os efeitos são aplicados em
+tempo real pelo módulo crt.py.
+
+MM12_Conjunto.png = Computer & MM12.png
+MM12_Monitor.png  = MM12_Plain.png
+CM14_Conjunto.png = Computer & CM12.png (a inscrição na caixa é CM14)
+CM14_Monitor.png  = CM14_Plain.png
+
+EuroXT_Caracteres.rom veio de isa_aga.zip fornecido no início do projeto.
+É uma cópia privada do anexo original, não um pacote para redistribuição.

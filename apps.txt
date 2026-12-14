@@ -1,0 +1,27 @@
+works
+raster=640x200 variation=49452
+                                            Microsoft (R) Works                 
+state=0 28cd:4044 op=39 steps=35110522 reads=272 writes=0 irq1=13
+raster=720x350 variation=147817
+                                            Microsoft (R) Works                 
+state=0 28cd:132e op=ff steps=35111234 reads=272 writes=0 irq1=13
+derive
+raster=640x200 variation=7107
+                                           Free:100%              Derive Algebra
+state=0 0070:02ab op=8a steps=35644125 reads=213 writes=0 irq1=15
+raster=720x350 variation=9051
+                                           Free:100%              Derive Algebra
+state=0 06c0:6ede op=3c steps=35641961 reads=213 writes=0 irq1=15
+qbasic
+raster=640x200 variation=80748
+                             Welcome to MS-DOS QBasic                           
+state=0 5b8c:138f op=fe steps=34566384 reads=218 writes=0 irq1=15
+raster=720x350 variation=147124
+                             Welcome to MS-DOS QBasic                           
+state=0 51b3:07b7 op=77 steps=34522191 reads=218 writes=0 irq1=15
+sky c
+raster=640x200 variation=56899
+state=0 f000:e8bf op=56 steps=33879159 reads=330 writes=0 irq1=13
+sky h
+raster=720x348 variation=65474
+state=0 0070:e851 op=ca steps=33862341 reads=330 writes=0 irq1=13

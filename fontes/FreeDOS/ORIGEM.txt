@@ -1,0 +1,14 @@
+FreeDOS (kernel 2043 e FreeCOM 0.86a), GNU GPL v2.
+Os pacotes oficiais completos incluem os seus avisos e as fontes em
+SOURCE/KERNEL/SOURCES.ZIP e SOURCE/FREECOM/SOURCES.ZIP, respetivamente.
+O KERNEL.SYS e o COMMAND.COM da imagem são byte a byte BIN/KERNL86.SYS
+e BIN/COMMAND.COM destes pacotes. O setor de arranque FAT12 deriva da
+imagem x86BOOT.img de 720 KiB da Floppy Edition de FreeDOS 1.4; as fontes
+do setor encontram-se na pasta boot do arquivo de fontes do kernel.
+A alteração ao BPB para a geometria do HD e a receita de construção da
+imagem estão em preparar_hd20.py. O MBR próprio está em src/mbr_hd20.S.
+
+Origem:
+https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/base/kernel/20250409.8/kernel.zip
+https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/repositories/1.4/base/freecom.zip
+https://www.ibiblio.org/pub/micro/pc-stuff/freedos/files/distributions/1.4/FD14-FloppyEdition.zip

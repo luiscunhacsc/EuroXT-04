@@ -1,0 +1,62 @@
+OK  PIT latch, IRQ0, divisor 65536, 896 Hz tone, speaker off
+OK  FIFO, retained code and branch flush
+OK  4770000 cycles target: 4770009 simulated
+OK  7150000 cycles target: 7150005 simulated
+OK  9540000 cycles target: 9540009 simulated
+OK  FPREM and C2
+OK  1048576 ALU cases
+OK  640 KiB
+OK  sector 2 read OK
+OK  > X
+OK  sector 2 read FAILED
+OK  HD20 SECTOR 2 OK
+OK  6 x 7 = 42
+OK  CGA
+OK  Hercules
+8 NOP/JMP 2M median: 0.025970 s
+CGA
+OK sector 2 read OK (5500001)
+OK > luis (6070001)
+OK HD20 SECTOR 2 OK (6500000)
+POST PIT divisor 1331, 9689 samples
+cycles=9540008 queue hits=760576
+OK C:\> (10689508)
+CPU boot + pace test 0.247s
+OK keyboard BAT, no F1, BIOS detects 8087
+OK 8087 OK (11349508)
+OK COIMBRA - Drive A OK (12249508)
+OK SCHNEIDER - Drive A OK (13149508)
+OK C:\> (9700000)
+OK euroxt (10600000)
+OK SETUP Ver 1.40 (10700000)
+OK 9.54 MHz (10800000)
+OK 7.15 MHz (11140000)
+OK 4.77 MHz (11270000)
+OK 7.15 MHz (11400000)
+OK 9.54 MHz (11530000)
+OK SETUP RAM
+OK C:\> (9700000)
+OK 8087 absent (10360000)
+Hercules
+OK sector 2 read OK (5400001)
+OK > luis (5970001)
+OK HD20 SECTOR 2 OK (6400000)
+POST PIT divisor 1331, 9689 samples
+cycles=9540003 queue hits=760547
+OK C:\> (10689482)
+CPU boot + pace test 0.218s
+OK keyboard BAT, no F1, BIOS detects 8087
+OK 8087 OK (11349482)
+OK COIMBRA - Drive A OK (12249482)
+OK SCHNEIDER - Drive A OK (13149482)
+OK C:\> (9600000)
+OK euroxt (10500000)
+OK SETUP Ver 1.40 (10600000)
+OK 9.54 MHz (10700000)
+OK 7.15 MHz (11040000)
+OK 4.77 MHz (11170000)
+OK 7.15 MHz (11300000)
+OK 9.54 MHz (11430000)
+OK SETUP RAM
+OK C:\> (9600000)
+OK 8087 absent (10260000)
